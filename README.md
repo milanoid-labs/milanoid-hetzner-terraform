@@ -84,6 +84,10 @@ tofu init
 tofu plan
 ```
 
+With [tofuenv](https://github.com/tofuutils/tofuenv), `tofu` runs the same OpenTofu version as
+CI: `.envrc` reads the `tofu_version` the workflows in `.github/workflows/` pin (they must all
+match) into `TOFUENV_TOFU_VERSION`, and tofuenv installs it on first use.
+
 ## Hyper Backup setup (DSM)
 
 The NAS side is configured by hand in DSM (Hyper Backup → **+** → Data backup task). If you
