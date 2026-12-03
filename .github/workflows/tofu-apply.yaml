@@ -1,7 +1,11 @@
 name: Tofu Apply
 
 on:
+  # Both filters must match: only a push to main that changes tofu code applies. Without
+  # branches, any branch push (e.g. Renovate's) runs apply; the AWS apply role only trusts
+  # main, so such runs fail at AssumeRoleWithWebIdentity.
   push:
+    branches: [main]
     paths:
       - '**.tf'
       - '.terraform.lock.hcl'
