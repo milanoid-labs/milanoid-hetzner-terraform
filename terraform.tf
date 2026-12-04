@@ -16,7 +16,7 @@ terraform {
       # Storage Box resources (hcloud_storage_box, hcloud_storage_box_subaccount) are
       # recent additions to the provider; older minors don't have them.
       source  = "hetznercloud/hcloud"
-      version = "~> 1.70.2"
+      version = "~> 1.71.0"
     }
     random = {
       source  = "hashicorp/random"
